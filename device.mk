@@ -14,6 +14,10 @@ TARGET_SCREEN_WIDTH := 720
 # Inherit from motorola sm6375-common
 $(call inherit-product, device/motorola/sm6375-common/common.mk)
 
+# Wi-Fi board data
+PRODUCT_PACKAGES += \
+    firmware_bdwlan_fogos_symlink
+
 # Dalvik heap, as on the tested fogos builds
 $(call inherit-product, frameworks/native/build/phone-xhdpi-4096-dalvik-heap.mk)
 
