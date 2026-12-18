@@ -19,9 +19,10 @@ AYAKA_REFRESH_RATE := 120 Hz
 AYAKA_RAM := 8 GB
 AYAKA_STORAGE := UFS 2.2
 
+# Export AyakaUI Device Properties
 PRODUCT_PRODUCT_PROPERTIES += \
     ro.ayaka.device.name=$(AYAKA_DEVICE_NAME) \
-    ro.ayaka.device.soc=$(AYAKA_SOC) \
+    ro.ayaka.device.processor=$(AYAKA_SOC) \
     ro.ayaka.device.battery=$(AYAKA_BATTERY) \
     ro.ayaka.device.screen=$(AYAKA_SCREEN) \
     ro.ayaka.device.refresh_rate=$(AYAKA_REFRESH_RATE) \
